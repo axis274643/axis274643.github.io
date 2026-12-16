@@ -5,6 +5,193 @@ title: CMU Semester Reviews
 permalink: /cmulife/
 ---
 
+# Fall 2026 
+{: #Fall-2026 }
+
+## Summary Statistics: 
+{: #Summary-Statistics-4 }
+
+### Courses taken: 
+- 15-210 Parallel and Sequential Data Structures and Algorithms (12 units)
+- 15-362 Computer Graphics (12 units)
+- 60-125 Introduction to 3D Animation Pipeline (12 units)
+- 33-224 Stars, Galaxies, and the Universe (9 units)
+- 57-101 Introduction to Music Technology (6 units)
+- 98-266 Student Taught Courses (StuCo): Private Pilot Ground School (3 units)
+- 57-226 Jazz Improvisation and Performance (3 units) 
+- 99-358 Introduction to Unity Game Engine (1 unit) (dropped)
+
+Total units: 54
+
+### Extracurriculars:
+- 15-251 Course Tutor
+- SCS Day Planning Committee
+- Artist's Alley (dropped)
+- AWAP (dropped)
+
+### Hobbies/recreation:
+- Biking (a little, my own bike and POGOH)
+- Clocktower and Avalon
+- Getting groceries from Trader Joe's
+- Cooking/Potlucks
+- Snacking
+- Walking and talking
+- Movies (Resident Evil, Sunrise on the Reaping, You Can See Everything)
+- Watching Frieren Season 2, Pantheon
+- Rockclimbing (once??)
+- Recruiting...
+
+### Health:
+- We Don't Talk About Breakfast; Lunch on campus (MPV is Exchange double egg sandwich with meat); Dinner usually I cook and meal prep for (2 meals a day average)
+- Sleep around 2:00 - 3:30 am average; Wake up 9:00 - 10:00 am average; 6 - 7.5 hours average; arrived on average 4-10 min late to morning classes... err...
+- Physical Exercise - gym count = 0 bro, ran three times, biked 3-4 times, walked a few times, cooked...
+- Mental: Fall 2025 had "Lots of work everyday, studying, stress from overthinking social things sometimes, internships argh argh bro", this is highkey not far off at all lol. I still felt buried in working with little to no free time for doing things I wanted to do. This time, it's for real INTERNSHIPS ARGH ARGH but also i got some so YAY
+
+## Overall Semester 1 Rating: 8/10
+{: #overall-rating-4 }
+
+### Breakdown
+- **Academics (quality)**: 8/10 - very dependent on class. I didn't like 210 lectures but graphis lectures were great. Astronomy was interesting, lectures were okay but lethargic. Classes are good in general though, there are resources and I feel like I learned a good amount. 
+- **Academics (enjoyment)**: 8/10 - On average I quite enjoyed all of my classes this semester I think, I don't believe it was as much of a strain on my brain as Fall 2025 with the four technicals or Spring 2026 with heavy programming courses and 266 demon. The content was diverse (algorithmic design and implementation vs. visual/spatial systems + math transformations vs. equation derivation and applications in physics vs. creative 3D modeling) so there were chances to take breaks from classes using other classes. And three of these (not algorithms) were topics I was specifically interested in, so I was decently invested in learning. 
+- **Social**: 6.5/10 - It was really bad in the first month of college -- I barely saw any of my friends from last year and felt pretty isolated because I didn't share many classes with most of them it was dramatically less convenient to just study and get food together. I also started cooking so I ate most of my meals alone. Exploring my interests through taking different courses has its consequences, I guess. I was also doing a lot of recruiting, in terms of career fair, talks, applications, online assessments, interviews, etc which took up a good bit of time and energy. I did go on a super fun cabin trip with my friends during fall break, which I remember saying was the most fun I had in a really long time. After that, I didn't have intro music technology anymore since it's a mini, so I had more time per week. I think the second half of the semester was much better socially, I got closer to a lot of cool new people, partly through being a 251 tutor and through clocktower. Actually, clocktower was super fun and helped a lot I think. While I met some new people, it was rough staying in touch with some of the people I was friends with last semester, since I didn't eat meals with anyone anymore, and often felt like studying alone was most productive. So, I would just study alone. But there were very real impacts of the differences in this semester on the core friend group, and while people still texted in the group chat, I don't think we hung out much at all. There were some relationship developments though. I hope everyone's doing well, but I think it was rough. I wrote this during Spring 2026: "I hope next semester I’ll have enough free time and mental space to be spontaneous and freely give away my best presence (having energy, being happy/upbeat/outgoing/positive) to others whenever they need it, wanna hang out, or I want to." I honestly don't think this happened fully, I was still withdrawn sometimes, especially back in my dorm I was always just tired and trying to be locked in, so when this is the case I don't act very warmly. But I guess I can't always just be the happy version of myself. I also wasn't very spontaneous this semester (cry) but this is still a goal I want to have. Not sure how feasible it will be next semester either... but we shall see. 
+- **Health**: 7/10 - Mental was not great in the first half but I was also experiencing a lot of new stuff through recruiting so it was interesting to challenge myself but I also felt really burnt out or like life was meaningless at times, but it got better in the second half when I met more people and hung out with friends and had some really good conversations and experiences. I was still quite busy though and using my gcal very intensely to make sure everything got done on time. Pretty much working everyday into the night, and working during most of each weekend oof. Physically, I'm not sure how good my nutrition was this semester because I was cooking for myself and tried to conserve money, my most common meals were air-fried chicken drumsticks, air-fried salmon with tomatoes, stir-fry chicken breast, all paired with some combination of vegetables lol. My sleep was honestly not great, I often zoned out or fell asleep in 210 or astronomy lecture. It was hard to get enough sleep because me and my roommate have very different sleep habits, and it's hard for me to sleep while she's awake, but this is something I'm still working on resolving so hopefully there's a solution. Probably better than doing buggy though. I basically did not exercise... except walking from Fairfax to campus I guess lol. It's sort of sad how much I fell from spring when I was going to the gym everyday oof. What do I do to get back on this though? 
+
+
+## Course Reviews 
+{: #Course-Reviews-4 }
+
+### 15-210 Parallel and Sequential Data Structures and Algorithms
+{: #course-15-210 }
+Nickname: 210, algos\\
+Professors: Daniel Anderson and Guy Blelloch\\
+Units: 12\\
+In-class: 4-5.5 hours/week\\
+Homework: 6-10 hours/week\\
+**Total work: 12-14 hours/week**\\
+**Difficulty: 8.5/10**\\
+**Rating: 7.5/10**\\
+This class was a bit of a fever dream. I remember feeling very scared of it before the semester started because I kept hearing form people that 15-210 is hard, but it's easier if you've done LeetCode or competitive programming (which I hadn't really). We learned about many different algorithms, which we got practice implementing both sequential and parallel ones. Things like divide and conquer (sequence algorithms using reduce, contraction, and scan), strengthening, dynamic programming, randomized algorithms, hashtables, binary search trees and AugTreapDict, graph searches, single source shortest path algorithms (BFS, Dijkstra's, k-hops, Bellman Ford), Floyd-Warshall, graph contraction using randomization, Minimum Spanning Trees using Boruvka's randomized algorithm, priority queues using leftist heaps, and memory efficiency/parallel scheduling. Oops I just listed the course schedule. Anyways, these were actually pretty useful in my recruitment process as well and stuff like graph algorithms and dynamic programming appeared in some interviews. I thought it was relatively interesting, but also don't feel like I remember how to implement many of these things. I'm not sure how deeply I learned it either because I got like 70% on the final and they made it super hard... the programming labs were interesting I think, and I did some in SML and some in C++. They were honestly pretty hard conceptually and required some creativity, and often I wasn't sure if my idea was right but if the logic follows it should work (whether it's an optimal implementation or not) which was pretty cool. I got style deducted on every assignment due to using print statements or print functions... overall I think the assignments were useful and the content was useful. The lectures though? I found them pretty boring most of the time and I actually can't stop myself from just spacing out at least every 5 minutes... this is probably very inefficient learning. I seriously considered skipping lectures and just looking at the slides myself, which I tested a few times but I still feel obligated to go to lecture for some reason, I think I still associate it with discipline. My reci TAs were pretty cool and I liked how they tried to get people to engage every Tuesday at 10 am. There were 3 quizzes and 2 midterms and 1 final, so pretty test heavy, but most of the time I left studying to the few days before Friday to do practice tests and make a cheatsheet because I was occupied with graphics or physics or something else earlier in the week. The tests were generally pretty hard, on one midterm the average was 50% lol. So I see why people say this class is hard. It's more conceptually difficult with having to apply the techniques you learn to a wide variety of problems and also a time crunch. But I don't think I spent as much time on this course as I expected to. 
+
+
+### 15-362 Computer Graphics
+{: #course-15-362 }
+Nickname: Graphics\\
+Professor: Oscar Dadfar\\
+Units: 12\\
+In-class: 4 hours/week\\
+Homework: 7-11 hours/week
+- Programming Assignment = ~6-10 hours/week
+- Mini-HW = 1 hour/week
+Midterm Project: ~8 hours on Simplification
+Final Project: ~6 hours w graphics group on Non-Photorealistic Rendering\\
+**Total work: 12-14 hours/week**\\
+**Difficulty: 8/10**\\
+**Rating: 8.5/10**\\
+Looking back, I think I really enjoyed this course. It combined a lot of my interests in art, 3D modeling, math (linear algebra, some probability, some calculus), physics (simulation and kinematics and light), and of course, CS/systems/programming/algorithms. Throughout the course, we basically implement the core features of our own 3D graphics software called Scotty3D. These core features are software rasterization, interactive mesh editing, realistic path tracing, and dynamic animation. In software rasterization, we basically take scene primitives/geometry and project them into screen space using depth buffers and color buffers and barycentric interpolation with various optimizations like sampling, mipmap, etc. In mesh editing, we implement various mesh manipulations using the halfedge mesh structure, local operations including flip edge, split edge, collapse edge (so annoying omg), extrude face, and global operations including tirangulation, linear subdivision, Catmull-Clark subdivision, Loop subdivision, isotropic remeshing, and simplification. In path tracing, we create camera rays, implement primitive intersections (triangle and sphere), construct a Bounding Volume Hierarchy (BVH) data structure for primitives to make ray-scene intersection faster, use BSDFs to calculate different material ray bounces, importance sampling with direct lighting, and environment lighting. In animation, we learn about spline interpolation (there's so many different types of splines), forward kinematics, and inverse kinematics. We also implement linear blend skinning (which is related to the weight painting in Maya) and particle simulation. There are also two projects throughout the semester, one at the mid semester and one at the end which are basically extensions to Scotty3D. Overall, I think I got a lot out of this course because it presented me with a path I could pursue to combine some more of my interests, although this path seems to mostly be research which can be interesting but uhhh may not make as much money? I really liked the instructor, Oscar, who fosters a lot of cats and had a ton of cats on his slides and this course was just very pro-cat and cat-heavy. Also meme-heavy. Apparently he's on the border of Gen-Z and millenial. There was a midterm and a final, both were pretty easy in my opinion, but I might also find graphics more intuitive with my experience in 3D modeling/art and using Maya. 
+
+
+### 33-224 Stars, Galaxies, and the Universe
+{: #course-33-224 }
+Nickname: Stars, physics, astronomy\\
+Professor: Matthew Walker\\
+Units: 9\\
+In-class: 3-4 hours/week\\
+Homework: 5-7 hours/week
+- Problem set = 4-5 hours/week
+- Textbook Reading = 2-3 hours/week
+**Total work: 8-10 hours/week**\\
+**Difficulty: 8/10**\\
+**Rating: 8/10**\\
+Mixed feelings about this class! I really really love the content because I really enjoy physics and astronomy. Throughout the course, I gained knowledge about both astronomical and cosmological concepts as well as the tools and techniques used to obtain these results, so that I better understand how we know what we say we know about celestial objects (i did not just copy the syllabus there!!!). We learned about the properties, structure, composition, and life cycle of stars, detection of exra-solar planets, gravitational lensing, structure of Milky Way an dother galaxies, evolution of galaxies, dynamics of the Universe, cosmology, evidence for dark matter, dark energy, and history of the universe. As I went through the course, I realized I'm really bad at remembering the details and explaining the concepts from a deeper mathematical understanding lens than just describing what happens. I'm not sure if this means I didn't truly understand the material, or if the math just didn't stick, or if the math wasn't deep enough, but that made me sort of sad because I want to be able to remember and explain all of these cool concepts and nuances to my friends. I did make some good friends (Sai and William!) through this course as we suffered from the hard homework problems and three midterms. It was a harder class than I expected because there was so much math and equation derivation that I didn't fully process. I appreciate a deeper mathematical understanding of these concepts but I'm not sure the deeper mathematical understanding really got to me. Much of lecture was often equation bash and manipulation, which made it easy for me to space out in class and I fell asleep sometimes to the professor's calming voice. I will say lectures were not the most engaging, but I sat at the front of class and this became the class I think I asked the most questions in throughout college and possibly my life. I just thought of a lot of questions somehow, possibly due to interest in the content, and had some pretty interesting dialogue with the professor. I especially enjoyed the last lecture, where he allowed students to just ask him about anything they found interesting within the realm of astrophysics. And there were a lot of questions to ask, since physics is inherently tied to things like the reality of existence, the meaning of life, philosophy, etc, so it was very cool. The TA for this class was uhh.... I skipped recitation a good amount. I will probably miss this class. 
+
+
+### 60-125 Introduction to 3D Animation Pipeline
+{: #course-60-125 }
+Nickname: Animation\\
+Professors: Sophia Videva\\
+Units: 12\\
+In-class: 3 hours/week\\
+Homework: 2-5 hours/week\\
+**Total work: 6-8 hours/week**\\
+**Difficulty: 5/10**\\
+**Rating: 7.5/10**\\
+This is a class I was super excited to take! I've always wanted to learn 3D modeling and animation, especially from an artistic perspective, like people who create movies at pixar or disney or just animators in general. The idea of being able to create a character in 3D, texture it, rig it, and animate it sounded really interesting to me, and I thought it would be a cool skill to learn in case I wanted to express myself or my stories through this medium in the future. It was also a refreshing break from my technical/mathy/logical classes. I could just sit at the computer and manipulate meshes into something from my imagination and bring it to life. However, I ended up not dedicating as much time to this class as I wish I did. I didn't put too much effort into creating something I'd be proud of, more of that time just went to my other classes or doing other things. This is very much a "you put in what you get out" course, like many art classes probably are, so yeah, I guess I didn't find it enjoyable enough to sink that much time into? Ultimately I realized that I find 3D modeling and animation to be pretty tedious, especially all the buttons you have to know in Maya and the technical object organization, steps, and everything was pretty complicated. We learned three different softwares too, including Maya for the main pipeline and animation, ZBrush for more versatile modeling/sculpting, and Adobe Substance Painter for texturing. I really wanted to bring a human character to life, like Cylsi, but ended up feeling like it was too tedious and I wouldn't have enough time to make it look good. I was making a human body in Zbrush and gave up when I realized I have to model clothes... and hair... oh my gosh the hair. I ended up making some other things like a spider cat with wings and shoes and an amongus cat with a backpack. I think my favorite part ultimately was creating the world scene and lighting that makes everything look incredible when rendered. The animating part was quite tedious too, with dealing with keyframes and running and everything. Wait, I think the most tedious part was rigging, including adding joints and controls for every joint. It just wasn't very fun and there are small details you can miss really easily. As an amateur, of course, experts probably don't worry about this lol. Overall great instructor and vibes, I'm glad I took the class even if it didn't reveal my secret passion for 3D modeling and animation. Pretty light and fun!
+
+
+### 57-101 Introduction to Music Technology
+{: #course-57-101 }
+Nickname: Music Tech\\
+Professor: Brian Riordan\\
+Units: 6\\
+In-class: 3 hours/week\\
+Homework: 1-3 hours/week
+**Total work: 4-6 hours/week**\\
+**Difficulty: 2/10**\\
+**Rating: 6/10**\\
+I was interested in this course because maybe this could combine music and CS!! I was a little mistaken in my perception though. This course is the intro course for Music Technology majors, teaching them essential software skills like MuseScore, Reaper (digital audio workstations and using microphones), and DaVinci Resolve (video editing). We learned about different types of cables, vocublary like sample rate and different types of microphones, and overall just the technology necessary for this major. I thought it was sort of fun to learn to use Reaper, but I already had experience with MuseScore and video editing. So overall not a great use of my time I think, but still an interesting experience. The instructor was funny and it was overall a different environment from my usual classes. I also learned to use MIDI to transform what I play on keyboards into notes on music notation on Reaper which I've always wanted to do. So another exploration class thath was sort of interesting, but I probably won't pursue it further. 
+
+
+### 98-266 Student Taught Courses (StuCo): Private Pilot Ground School
+{: #course-98-266 }
+Nickname: learn to fly\\
+Professor: Advait Madhekar\\
+Units: 3\\
+In-class: 1.5 hours/week\\
+Homework: 0.5 hours/week\\
+**Total work: 2 hours/week**\\
+**Difficulty: 5/10**\\
+**Rating: 6/10**\\
+This was a cool class!! I've always wanted to be a pilot and getting my pilot's license one day is on my bucket list, so I thought this might be a good way to dip my toes in and see what it's like. Unfortunately, a lot of the content was hard for me to learn because I didn't put much effort into understanding it or take it too seriously, but also there was just a ton of information to memorize and it was very dense. The instructor put effort into making us practice skills like reading METAR and TAF but it wasn't super interesting to me and was hard to learn and memorize. I felt like a lot of the system and practices and stuff they test on the exam is outdated, but oh well. I can see why it's important to know if you want to fly an airplane. I think at this point in my life I'm too lazy to put time into learning all of that though. Near the end of the semester we took a trip to the KAGC control tower which was fun!! I also got to schedule a discovery flight with my friend, so we both got to fly a Cessna airplane for 30 min each for $70 which was honestly incredible and made everything very worth it. The vibes were good though, and I got to do something I've always wanted to do, which was fly. 
+
+
+### 57-226 Jazz Improvisation and Performance (dropped)
+{: #course-57-226 }
+Nickname: jazz\\
+Professor: Mark Synder\\
+Units: 3\\
+In-class: 1.5 hours/week\\
+Homework: ur supposed to practice\\
+**Total work: 2 hours/week**\\
+**Difficulty: 5/10**\\
+**Rating: 4/10**\\
+I went to 3-4 sessions I think, and then dropped it because they had 4 pianists and I wasn't practicing anyway so I didn't think I was getting much out of this class. I've always wanted to get better at jazz piano and improvisation, but idk it's so hard, and I wasn't willing to put in the time to practice it and truly understand it, so I dropped the class. Essentially it's like just a group of students learning about and listening to jazz and jamming together. 
+
+
+### 99-358 Introduction to Unity Game Engine (dropped)
+{: #course-98-358 }
+Nickname: Unity\\
+Professor: Hugh Dyar\\
+Units: 1\\
+In-class: 4 hours/week\\
+Homework: yeah there was homework\\
+**Total work: probably 5 hours/week**\\
+**Difficulty: ~/10**\\
+**Rating: ~/10**\\
+I went to one class, and I quite liked the instructor, but I couldn't make it to the next class because my friend was celebrating her birthday and playing paintball and I really wanted to play paintball, and after that just never found the time to catch up and do the homework and everything. I think one thing I realized this semester is I don't have much patience for learning software and all the buttons and steps to do things. At least, not right now. Maybe in the future. But it seemed like a pretty good course, felt like I was in good hands. 
+
+
+### More Summary Statistics
+{: #More-Summary-Statistics-4}
+GPA: 4.0\\
+Average course rating: 7.25/10 (unweighted), 7.56 (weighted by units)\\
+In-class hours/week: 18-21 hours/week\\
+Total hours/week: 44-49 hours/week\\
+15-251 Course Tutor: avg 2 hours/week\\
+SCS Day Plannign Committee: 1 hour/week\\
+Recruiting: 5-6 hours/week??\\
+Cooking + shopping: 3-4 hours/week
+Eating/walking/routine: 5 hours/day * 7 = 35 hours/week
+
+Total hours/week used = 91-96\\
+Total waking hours/week = (24-7) * 7 = 119\\
+Free time left = 23-28 hours/week = ~3-4 hours/day?????
+Feels nothing like this. Everytime I do this calculation, something doesn't add up because I definitely don't feel like I have 3-4 hours free per day. Where does it go? Is it wasted from inefficient working? Is it just error from my estimations? I think I spend maybe 10 hours a week at most on fun things, like hanging out with friends, talking to people, watching a movie or eating out once in a while, etc, often even less. Maybe all the mental breaks add up? I swear I was being generous with 5 hours/day for eating/walking/routine too. Soooo I'm not quite sure what's happening lol. 
+
+### Reflection
+To be honest, overall, I think this was a pretty successful semester. Even though I was more miserable during the first half, I was doing a lot of recruiting and got to experience handing my resumes to recruiters and pitching myself and networking a little which was good. It was very tiring, and felt dry at times, but I ended up with three offers from ACS, JHU APL, and Amazon, which I'm happy with. I got a good amount of OA and interview practice in as well. Then, the second half of this semester, I got to experience life a little more, got to know cool people, and went on two major trips with friends out of Pittsburgh. I went on a cabin trip to ohiopyle and we did whitewater rafting which was so super fun!! I also got to experience living with my friends, and we cooked several meals together, played nintendo switch, hide and seek to scare each other, made a fire to roast smores, went on an excursion in the dark trails at night to look at the stars, etc and all that, which really revived my inner child or something heheheh idk it was just really fun and good times good escape. Celebrated five friends' birthdays. One of my friends got a lot of people to go to SCS ball which was super fun and me and a friend taught everyone a ballroom dance so everyone was just ballroom dancing! Thanksgiving break was also pretty fun, I first off flew an airplane, and then went to two potluck friendsgivings (there was another one earlier), cooked with friends, went on an exploration walk and climbed stuff, and more. Board game night was fun too (failed at Coup). Walked a half-marathon one night with a friend and spent hours talking with another night (and almost getting in trouble sitting on the east parking garage roof). Went on a camping trip on Friday of finals week before I flew out, got our car stuck in the mud, spent all our brain cells getting it out in 30 degree weather. I think there were some good memories in spite of how much work I felt like I had. Is this a chronic illusion at CMU? How can I stay more present and just not stress so much about the work pile I have on the side? Hmm... anyways, I'm feeling pretty grateful and satisfied with how it went, I hope next semester will be fun and full of new memories, experiences, and friends as well! One thing is I ended up doing almost 0 clubs and extracirriculars this semester though, despite wanting to try out new ones like Artist's Alley, Game Creation Society, AWAP, KPDC, and some others previously. I think this is because I just didn't find the GBM very worth my time or fun or interesting? I'm not sure, but maybe this is something I just really have to commit to. It's hard to when you have work on your back though. Next semester I'm thinking of joining Wushu or Tricking for some more physical activity, and I've always wanted to learn more martial arts or tricks or dancing. DS was super cool. I'll probably still be on SCS Day Planning Committee, and then there's talk of doing a booth for Social Deduction Club. I forgot it was a club lol oops. Would I be member then? Hmmm. I'm probably going to TA 251 or 210 next semester as well, so I'm excited for that! (and also a bit scared). Hopefully it goes well. I think my indecisiveness has not improved at all as I've lived, and I still mull and agonize over things like courses, whether I should TA, what to say to people sometimes, and just future decisions in general. Anyways, i'm just yapping, this semester i accidentally wrote a lot on everything lol. Ahhhhh i also need to figure out housing.... 
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Summer 2026
 {: #Summer-2026 }
 
@@ -127,7 +314,7 @@ Total units: 51
 ### Health:
 - No more breakfast LOL (sometimes drink milk or eat banana); Lunch; Dinner (2 meals a day average)
 - Sleep around 12:30 - 1:30 am average; Wake up 8:00 - 8:30 am average; 6.5 - 7.5 hours average (maybe 6 - 6.5 hour average with buggy on weekends); gym starting around 8:40 - 8:50 am every day (always late oops and when I'm not gymming I'm typically 10 min late to 266)
-- Physical Exercise - gym count = 3-4 times a week (pull, push, legs, core, sports/cardio) = around 50 times, ran with Stephen Zhang several times, biked once, basketball 2 times, pickleball once, soccer once, swimming once, tennis once, rockclimbing 4-5 times
+- Physical Exercise - gym count = 3-4 times a week (pull, push, legs, core, sports/cardio) = around 50 times, ran with my friend (who's doing the run the date challenge) several times, biked once, basketball 2 times, pickleball once, soccer once, swimming once, tennis once, rockclimbing 4-5 times
 - Mental: SOOOOOOO MUCH WORK (crying) lowkey made me question my life, I was scheduling the hell out of my google calendar literally every hours was spent studying or used in someway (I actually had almost no time to waste or i would probably fall behind) so it was pretty stressful honestly, I had very little time to properly socialize with anyone outside of studying and I felt really bad and didn't really take care of my social relationships sometimes (there were a few moments where I messed up but I also think they were valuable learning opportunities and helped me learn how to navigate people), cold emailing for research was argh but at least I did it. I think one thing I noticed was that at times I felt maybe so stressed or burnt out from working all the time and not having enough time to myself that I wanted to withdraw from being around other people at all, probably just to decrease my mental load. I felt like I had no breathing room, and socializing people sometimes might take too much time and offset me from my super strict schedule. Other times it was more flexible and I could afford to get sidetracked but this semester I was busy enough that I couldn't afford getting sidetracked so often without feeling more stressed/insane lol.
 
 ## Overall Semester 2 Rating: 6.5/10
@@ -379,7 +566,7 @@ Homework: avg 6 hours/week
 - Office Hours = 1-2 hours/week
 
 **Total work: 11 hours/week**\\
-Final Project: ~12 hours w Steven Gu on Spectral Clustering\\
+Final Project: ~12 hours w friend on Spectral Clustering\\
 **Difficulty: 8/10**\\
 **Rating: 6/10**\\
 Did not really like this class, I can see how it's super useful in CS but I struggled remembering all the relationships between subspaces and matrices and pivot columns and everything because the proofs seemed sorta arbitrary and dependent on axioms that didn't completely make sense to me. Also, it was hard to visualize a lot of it. There were a lot of formulas and definitions to memorize, and in class Pavel went pretty fast so I was just trying to scribble notes the whole time. Although I understand there is a lot of content to cover, and he was pretty good-natured and a good lecturer. What I heard from upperclassman (although they had a different lecturer) was that this class was pretty easy, but I think I found it almost as hard as concepts, maybe even more so at times. I found concepts more intuitive at times. I stressed a lot about the final project, but it ended up being really cool to research and implement. 

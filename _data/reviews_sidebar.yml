@@ -1,3 +1,30 @@
+- text: Fall 2026
+  id: Fall-2026
+- text: Summary Statistics
+  id: Summary-Statistics-4
+- text: Overall Rating
+  id: overall-rating-4
+- text: Course Reviews
+  id: Course-Reviews-4
+  children:
+    - text: 15-210 Parallel and Sequential Data Structures and Algorithms
+      id: course-15-210
+    - text: 15-362 Computer Graphics
+      id: course-15-362
+    - text: 33-224 Stars, Galaxies, and the Universe
+      id: course-33-224
+    - text: 60-125 Introduction to 3D Animation Pipeline
+      id: course-60-125
+    - text: 57-101 Introduction to Music Technology
+      id: course-57-101
+    - text: 98-266 Student Taught Courses (StuCo): Private Pilot Ground School
+      id: course-98-266
+    - text: 57-226 Jazz Improvisation and Performance
+      id: course-57-226
+    - text: 99-358 Introduction to Unity Game Engine
+      id: course-99-358
+    - text: More Summary Statistics
+      id: More-Summary-Statistics-4
 - text: Summer 2026
   id: Summer-2026
 - text: Summary Statistics
