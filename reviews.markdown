@@ -18,7 +18,7 @@ permalink: /cmulife/
 - 33-224 Stars, Galaxies, and the Universe (9 units)
 - 57-101 Introduction to Music Technology (6 units)
 - 98-266 Student Taught Courses (StuCo): Private Pilot Ground School (3 units)
-- 57-226 Jazz Improvisation and Performance (3 units) 
+- 57-226 Jazz Improvisation and Performance (3 units) (dropped) 
 - 99-358 Introduction to Unity Game Engine (1 unit) (dropped)
 
 Total units: 54
