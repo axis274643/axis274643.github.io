@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #ffffff; --fg: #1f1f1f; --fg-muted: #6b6b6b; --line: rgba(0,0,0,.14); color-scheme: light; }
+.dark { --bg: #161616; --fg: #ececec; --fg-muted: #a0a0a0; --line: rgba(255,255,255,.16); color-scheme: dark; }
+
+@layer base {
+  body { @apply font-serif text-[15px] leading-[1.7] antialiased; background: var(--bg); color: var(--fg); }
+  h1, h2, h3 { @apply font-display; }
+  h1 { @apply text-[2rem] font-semibold tracking-tight leading-tight; }
+  h2 { @apply text-2xl font-medium tracking-tight mt-10 mb-3; }
+  h3 { @apply text-lg font-semibold mt-8 mb-2; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-3xl px-6 sm:px-8; }
+  .container-wide { @apply mx-auto w-full max-w-5xl px-6 sm:px-8; }
+  .label-mono { @apply font-mono text-[11px] uppercase tracking-widest text-[var(--fg-muted)]; }
+  .link { @apply underline underline-offset-4 decoration-[var(--line)] hover:decoration-current; }
+
+  /* decrypted review HTML */
+  .prose-reviews h1 { @apply mt-14 first:mt-0 mb-3; }
+  .prose-reviews p { @apply my-3; }
+  .prose-reviews ul { @apply list-disc pl-5 my-3; }
+  .prose-reviews ol { @apply list-decimal pl-5 my-3; }
+  .prose-reviews a { @apply underline underline-offset-4; }
+  .prose-reviews hr { border-color: var(--line); @apply my-8; }
+}
