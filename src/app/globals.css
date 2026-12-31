@@ -2,28 +2,133 @@
 @tailwind components;
 @tailwind utilities;
 
-:root { --bg: #ffffff; --fg: #1f1f1f; --fg-muted: #6b6b6b; --line: rgba(0,0,0,.14); color-scheme: light; }
-.dark { --bg: #161616; --fg: #ececec; --fg-muted: #a0a0a0; --line: rgba(255,255,255,.16); color-scheme: dark; }
+/* Registered so the sky can fade between day and night */
+@property --sky-high { syntax: '<color>'; inherits: true; initial-value: #9acdeb; }
+@property --sky-mid { syntax: '<color>'; inherits: true; initial-value: #cbe6ee; }
+@property --sky-low { syntax: '<color>'; inherits: true; initial-value: #f6f3d7; }
+@property --ground { syntax: '<color>'; inherits: true; initial-value: #5f9a4d; }
+@property --stars { syntax: '<number>'; inherits: true; initial-value: 0; }
+
+:root {
+  --sky-high: #9acdeb;
+  --sky-mid: #cbe6ee;
+  --sky-low: #f6f3d7;
+  --ground: #5f9a4d;
+  --on-ground: #0f2416;
+  --stars: 0;
+  --fg: #1d3446;
+  --fg-muted: #2f4c60;
+  --pencil: rgba(29, 52, 70, 0.45);
+  --field: rgba(255, 255, 255, 0.45);
+  --scene: clamp(340px, 60vh, 580px);
+  --ground-h: 60px;
+  color-scheme: light;
+  transition: --sky-high 2.4s, --sky-mid 2.4s, --sky-low 2.4s, --ground 2.4s, --stars 2.4s;
+}
+
+.dark {
+  --sky-high: #0a1330;
+  --sky-mid: #162a52;
+  --sky-low: #2b4a70;
+  --ground: #14303a;
+  --on-ground: #d5e3e6;
+  --stars: 0.75;
+  --fg: #e6ecf5;
+  --fg-muted: #afc0d8;
+  --pencil: rgba(230, 236, 245, 0.45);
+  --field: rgba(255, 255, 255, 0.07);
+  color-scheme: dark;
+}
 
 @layer base {
-  body { @apply font-serif text-[15px] leading-[1.7] antialiased; background: var(--bg); color: var(--fg); }
-  h1, h2, h3 { @apply font-display; }
-  h1 { @apply text-[2rem] font-semibold tracking-tight leading-tight; }
-  h2 { @apply text-2xl font-medium tracking-tight mt-10 mb-3; }
-  h3 { @apply text-lg font-semibold mt-8 mb-2; }
+  html { scroll-behavior: smooth; background: var(--sky-high); }
+
+  /* The whole page is sky, and it meets the sea at the horizon in the footer */
+  body {
+    @apply font-serif text-[17px] leading-[1.7] antialiased relative isolate;
+    color: var(--fg);
+    transition: color 1.2s;
+    background: linear-gradient(
+      to bottom,
+      var(--sky-high),
+      var(--sky-mid) min(55%, 1000px),
+      var(--sky-low) calc(100% - var(--ground-h) - var(--scene) * 0.5)
+    );
+  }
+
+  /* Faint stars on up through the page, kept clear of the reading column */
+  body::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 calc(var(--ground-h) + var(--scene));
+    z-index: -2;
+    opacity: var(--stars);
+    pointer-events: none;
+    background-size: 430px 470px;
+    background-image:
+      radial-gradient(circle at 12% 18%, #fff6dc 1px, transparent 1.8px),
+      radial-gradient(circle at 71% 9%, #fff6dc 0.7px, transparent 1.5px),
+      radial-gradient(circle at 38% 52%, #fff6dc 0.8px, transparent 1.6px),
+      radial-gradient(circle at 88% 61%, #fff6dc 1.2px, transparent 2px),
+      radial-gradient(circle at 22% 83%, #fff6dc 0.7px, transparent 1.5px),
+      radial-gradient(circle at 59% 91%, #fff6dc 0.9px, transparent 1.7px);
+    -webkit-mask-image: linear-gradient(to right, #000, transparent calc(50% - 330px), transparent calc(50% + 330px), #000);
+    mask-image: linear-gradient(to right, #000, transparent calc(50% - 330px), transparent calc(50% + 330px), #000);
+  }
+
+  h1, h2, h3 { @apply font-hand leading-tight; }
+  h1 { @apply text-5xl; }
+  h2 { @apply text-3xl mt-10 mb-2; }
+  h3 { @apply text-2xl mt-8 mb-1; }
+
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 4px; }
 }
 
 @layer components {
-  .container-page { @apply mx-auto w-full max-w-3xl px-6 sm:px-8; }
+  .container-page { @apply mx-auto w-full max-w-2xl px-6 sm:px-8; }
   .container-wide { @apply mx-auto w-full max-w-5xl px-6 sm:px-8; }
-  .label-mono { @apply font-mono text-[11px] uppercase tracking-widest text-[var(--fg-muted)]; }
-  .link { @apply underline underline-offset-4 decoration-[var(--line)] hover:decoration-current; }
+
+  .link, .prose-reviews a, .nav-link[aria-current] {
+    text-decoration: underline wavy var(--pencil) 1.5px;
+    text-underline-offset: 5px;
+  }
+  .link:hover, .nav-link:hover { text-decoration: underline wavy currentColor 1.5px; text-underline-offset: 5px; }
+
+  /* An outline that looks drawn in one go */
+  .pencil-box {
+    border: 2px solid var(--pencil);
+    border-radius: 14px 200px 18px 180px / 190px 16px 210px 14px;
+    background: var(--field);
+  }
+
+  .pencil-box:focus-visible { outline: none; border-color: currentColor; }
+
+  .meadow {
+    display: block;
+    position: relative;
+    z-index: -1;
+    width: 100%;
+    height: var(--scene);
+    margin-top: calc(var(--scene) * -0.16);
+    pointer-events: none;
+  }
+  .ground {
+    display: flex;
+    align-items: center;
+    height: var(--ground-h);
+    background: var(--ground);
+    color: var(--on-ground);
+  }
 
   /* decrypted review HTML */
-  .prose-reviews h1 { @apply mt-14 first:mt-0 mb-3; }
+  .prose-reviews h1 { @apply mt-16 first:mt-0 mb-3; }
   .prose-reviews p { @apply my-3; }
   .prose-reviews ul { @apply list-disc pl-5 my-3; }
   .prose-reviews ol { @apply list-decimal pl-5 my-3; }
-  .prose-reviews a { @apply underline underline-offset-4; }
-  .prose-reviews hr { border-color: var(--line); @apply my-8; }
+  .prose-reviews hr { border-color: var(--pencil); @apply my-8; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  :root, body { transition: none; }
 }

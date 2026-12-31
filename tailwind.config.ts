@@ -7,8 +7,7 @@ const config: Config = {
     extend: {
       fontFamily: {
         serif: ['var(--font-newsreader)', 'Georgia', 'serif'],
-        display: ['var(--font-fraunces)', 'Georgia', 'serif'],
-        mono: ['var(--font-jetbrains-mono)', 'ui-monospace', 'monospace'],
+        hand: ['var(--font-gaegu)', 'Comic Sans MS', 'cursive'],
       },
     },
   },

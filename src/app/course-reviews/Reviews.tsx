@@ -42,7 +42,7 @@ export function Reviews() {
 
   if (!content) {
     return (
-      <form onSubmit={submit} className="mx-auto max-w-xs px-6 pt-12 space-y-4 text-center">
+      <form onSubmit={submit} className="mx-auto max-w-sm px-6 pt-4 space-y-4 text-center">
         <h1>Course reviews</h1>
         <input
           type="password"
@@ -52,21 +52,21 @@ export function Reviews() {
           required
           value={password}
           onChange={(e) => setPassword(e.target.value)}
-          className="w-full rounded border border-[var(--line)] bg-transparent px-3 py-2"
+          className="pencil-box w-full px-5 py-2"
         />
-        <button disabled={busy} className="w-full rounded border border-[var(--line)] px-3 py-2 font-display">
+        <button disabled={busy} className="pencil-box w-full px-3 py-1.5 font-hand text-xl">
           {busy ? 'Checking…' : 'Enter'}
         </button>
-        <p role="alert" className="text-sm text-[var(--fg-muted)]">{error}</p>
+        <p role="alert" className="text-base">{error}</p>
       </form>
     );
   }
 
   return (
     <div className="container-wide flex flex-col md:flex-row gap-10">
-      <nav className="md:sticky md:top-4 md:max-h-[calc(100vh-2rem)] md:w-56 md:shrink-0 overflow-y-auto text-[13px] leading-snug">
+      <nav className="md:sticky md:top-4 md:max-h-[calc(100vh-2rem)] md:w-56 md:shrink-0 overflow-y-auto text-sm leading-snug">
         {content.toc.map((t) => (
-          <a key={t.id} href={`#${t.id}`} className={`block py-1 ${t.level === 1 ? 'label-mono mt-3' : 'pl-2'}`}>
+          <a key={t.id} href={`#${t.id}`} className={`block py-1 ${t.level === 1 ? 'font-hand text-xl mt-3' : 'pl-2 text-[var(--fg-muted)]'}`}>
             {t.text}
           </a>
         ))}

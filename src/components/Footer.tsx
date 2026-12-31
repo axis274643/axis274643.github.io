@@ -1,3 +1,5 @@
+import { Meadow } from './Meadow';
+
 const LINKS = [
   { href: 'https://github.com/axis274643', label: 'GitHub' },
   { href: 'https://www.instagram.com/auioeyesir_katotemesaelp', label: 'Instagram' },
@@ -6,11 +8,14 @@ const LINKS = [
 
 export function Footer() {
   return (
-    <footer className="container-wide">
-      <div className="flex gap-5 border-t border-[var(--line)] py-6 font-display text-[15px]">
-        {LINKS.map((l) => (
-          <a key={l.href} href={l.href}>{l.label}</a>
-        ))}
+    <footer>
+      <Meadow />
+      <div className="ground">
+        <div className="container-wide flex gap-6 font-hand text-xl">
+          {LINKS.map((l) => (
+            <a key={l.href} href={l.href} className="hover:underline underline-offset-4">{l.label}</a>
+          ))}
+        </div>
       </div>
     </footer>
   );
